@@ -1,0 +1,1013 @@
+# depslib dependency file v1.0
+1532569572 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\main.cpp
+	"scenemenu.h"
+	"sceneloading.h"
+	"scenegame.h"
+	"scenegame2.h"
+	"sceneselection.h"
+	"scenegame3.h"
+	"scenegame4.h"
+	"scenegame5.h"
+	"scenescoreboard.h"
+	"sceneconsole.h"
+	"ywgo.h"
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+
+1530427573 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\animation.h
+	<SFML/Graphics.hpp>
+
+1527899043 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\animation.cpp
+	<SFML/Graphics.hpp>
+	"animation.h"
+
+1532392042 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\player.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1530979203 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\player.cpp
+	<SFML/Graphics.hpp>
+	"player.h"
+	"animation.h"
+	"collider.h"
+
+1528493303 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\collider.h
+	<SFML/Graphics.hpp>
+
+1528493788 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\collider.cpp
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1530429718 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\platform.cpp
+	<SFML/Graphics.hpp>
+	"platform.h"
+	"collider.h"
+
+1530000636 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\platform.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1528487503 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\colliderc.cpp
+	<SFML/Graphics.hpp>
+	"colliderC.h"
+
+1528487220 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\colliderc.h
+	<SFML/Graphics.hpp>
+
+1532211486 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\bullet.cpp
+	<SFML/Graphics.hpp>
+	"bullet.h"
+	"player.h"
+
+1532211486 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\bullet.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1527899043 source:d:\juego\juego\game\animation.cpp
+	<SFML/Graphics.hpp>
+	"animation.h"
+
+1527898980 d:\juego\juego\game\animation.h
+	<SFML/Graphics.hpp>
+
+1529908673 source:d:\juego\juego\game\bullet.cpp
+	<SFML/Graphics.hpp>
+	"bullet.h"
+	"player.h"
+
+1529912091 d:\juego\juego\game\bullet.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1528493303 d:\juego\juego\game\collider.h
+	<SFML/Graphics.hpp>
+
+1528493788 source:d:\juego\juego\game\collider.cpp
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1530070724 source:d:\juego\juego\game\main.cpp
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"animation.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"stage.h"
+	"enemy.h"
+
+1529915464 d:\juego\juego\game\player.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1530000636 d:\juego\juego\game\platform.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1529998381 source:d:\juego\juego\game\platform.cpp
+	<SFML/Graphics.hpp>
+	"platform.h"
+	"collider.h"
+
+1529915995 source:d:\juego\juego\game\player.cpp
+	<SFML/Graphics.hpp>
+	"player.h"
+	"animation.h"
+	"collider.h"
+
+1529914068 source:d:\juego\juego\game\stage.cpp
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"animation.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+
+1530070365 d:\juego\juego\game\stage.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+	"platform.h"
+
+1530058946 d:\juego\juego\game\enemy.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1530070229 source:d:\juego\juego\game\enemy.cpp
+	<SFML/Graphics.hpp>
+	"enemy.h"
+	"animation.h"
+	"collider.h"
+
+1531531520 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\enemy.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"enemy.h"
+	"animation.h"
+	"collider.h"
+
+1531524130 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\enemy.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1531762090 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\stage.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+	"platform.h"
+
+1532568244 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\menu.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"menu.h"
+	"data.h"
+	"scoreboard.h"
+
+1532561371 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\menu.h
+	"SFML/Graphics.hpp"
+
+1532307815 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\extras.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"player.h"
+	"abilities.h"
+
+1532385399 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\textures.h
+	<SFML/Graphics.hpp>
+	<iostream>
+	<cstdlib>
+
+1532561351 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenemenu.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"menu.h"
+
+1531689087 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\sceneloading.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+
+1532551963 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenegame.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"points.h"
+	"data.h"
+
+1532380314 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\hud.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+
+1531847484 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\enemy2.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"enemy2.h"
+	"animation.h"
+	"collider.h"
+
+1531847439 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\enemy2.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1532558606 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenegame2.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1532380084 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\bullet2.cpp
+	<SFML/Graphics.hpp>
+	"bullet2.h"
+
+1532380084 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\bullet2.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1531973025 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\selection.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"selection.h"
+	<cstring>
+
+1531966931 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\selection.h
+	"SFML/Graphics.hpp"
+	<cstring>
+
+1532558652 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\sceneselection.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"selection.h"
+	"textures.h"
+	"data.h"
+
+1532488901 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\data.h
+	<cstring>
+
+1532288032 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\abilities.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	"player.h"
+	"bullet.h"
+
+1532558606 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenegame3.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1532551963 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\ywgo.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"menu.h"
+	"data.h"
+	"scoreboard.h"
+
+1527899043 source:c:\users\administrador\desktop\juego\game\animation.cpp
+	<SFML/Graphics.hpp>
+	"animation.h"
+
+1530427573 c:\users\administrador\desktop\juego\game\animation.h
+	<SFML/Graphics.hpp>
+
+1530585134 source:c:\users\administrador\desktop\juego\game\bullet.cpp
+	<SFML/Graphics.hpp>
+	"bullet.h"
+	"player.h"
+
+1530585557 c:\users\administrador\desktop\juego\game\bullet.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1528493303 c:\users\administrador\desktop\juego\game\collider.h
+	<SFML/Graphics.hpp>
+
+1530979203 c:\users\administrador\desktop\juego\game\player.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1531868803 source:c:\users\administrador\desktop\juego\game\bullet2.cpp
+	<SFML/Graphics.hpp>
+	"bullet2.h"
+
+1531862514 c:\users\administrador\desktop\juego\game\bullet2.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1528493788 source:c:\users\administrador\desktop\juego\game\collider.cpp
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1531531520 source:c:\users\administrador\desktop\juego\game\enemy.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"enemy.h"
+	"animation.h"
+	"collider.h"
+
+1531524130 c:\users\administrador\desktop\juego\game\enemy.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1531847484 source:c:\users\administrador\desktop\juego\game\enemy2.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"enemy2.h"
+	"animation.h"
+	"collider.h"
+
+1531847439 c:\users\administrador\desktop\juego\game\enemy2.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1532010141 source:c:\users\administrador\desktop\juego\game\main.cpp
+	"scenemenu.h"
+	"sceneloading.h"
+	"scenegame.h"
+	"scenegame2.h"
+	"sceneselection.h"
+	"scenegame3.h"
+	"ywgo.h"
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+
+1531967335 c:\users\administrador\desktop\juego\game\scenemenu.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"menu.h"
+
+1531678717 c:\users\administrador\desktop\juego\game\menu.h
+	"SFML/Graphics.hpp"
+
+1531689087 c:\users\administrador\desktop\juego\game\sceneloading.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+
+1532007248 c:\users\administrador\desktop\juego\game\scenegame.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+
+1531864202 c:\users\administrador\desktop\juego\game\textures.h
+	<SFML/Graphics.hpp>
+	<iostream>
+	<cstdlib>
+
+1531870653 c:\users\administrador\desktop\juego\game\hud.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+
+1530000636 c:\users\administrador\desktop\juego\game\platform.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1531762090 c:\users\administrador\desktop\juego\game\stage.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+	"platform.h"
+
+1532003725 c:\users\administrador\desktop\juego\game\extras.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"player.h"
+	"abilities.h"
+
+1532001153 c:\users\administrador\desktop\juego\game\abilities.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	"player.h"
+
+1532007758 c:\users\administrador\desktop\juego\game\scenegame2.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1531967004 c:\users\administrador\desktop\juego\game\data.h
+	<cstring>
+
+1531968217 c:\users\administrador\desktop\juego\game\sceneselection.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"selection.h"
+	"textures.h"
+	"data.h"
+
+1531966931 c:\users\administrador\desktop\juego\game\selection.h
+	"SFML/Graphics.hpp"
+	<cstring>
+
+1532007940 c:\users\administrador\desktop\juego\game\scenegame3.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1531976244 c:\users\administrador\desktop\juego\game\ywgo.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"menu.h"
+
+1531881047 source:c:\users\administrador\desktop\juego\game\menu.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"menu.h"
+
+1530429718 source:c:\users\administrador\desktop\juego\game\platform.cpp
+	<SFML/Graphics.hpp>
+	"platform.h"
+	"collider.h"
+
+1530979203 source:c:\users\administrador\desktop\juego\game\player.cpp
+	<SFML/Graphics.hpp>
+	"player.h"
+	"animation.h"
+	"collider.h"
+
+1531973025 source:c:\users\administrador\desktop\juego\game\selection.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"selection.h"
+	<cstring>
+
+1532558606 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenegame4.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1532558606 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenegame5.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1532483136 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\points.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+
+1532550804 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scoreboard.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"scoreboard.h"
+	"data.h"
+
+1532550828 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scoreboard.h
+	<cstring>
+	"data.h"
+
+1532566048 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\scenescoreboard.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"data.h"
+	"scoreboard.h"
+
+1532569447 source:c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\console.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"console.h"
+	"data.h"
+	"scoreboard.h"
+
+1532569442 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\console.h
+	"SFML/Graphics.hpp"
+
+1532569404 c:\users\cryoxz\desktop\utn 2018\lab 2\juego\game\sceneconsole.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"console.h"
+
+1527899043 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\animation.cpp
+	<SFML/Graphics.hpp>
+	"animation.h"
+
+1530427573 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\animation.h
+	<SFML/Graphics.hpp>
+
+1532211486 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\bullet.cpp
+	<SFML/Graphics.hpp>
+	"bullet.h"
+	"player.h"
+
+1532211486 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\bullet.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1528493303 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\collider.h
+	<SFML/Graphics.hpp>
+
+1532392042 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\player.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1532380084 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\bullet2.cpp
+	<SFML/Graphics.hpp>
+	"bullet2.h"
+
+1532380084 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\bullet2.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+	"player.h"
+
+1528493788 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\collider.cpp
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1563998710 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\console.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"console.h"
+	"data.h"
+	"scoreboard.h"
+
+1563998542 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\console.h
+	"SFML/Graphics.hpp"
+
+1532488901 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\data.h
+	<cstring>
+
+1563958596 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scoreboard.h
+	<cstring>
+	"data.h"
+
+1531531520 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\enemy.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"enemy.h"
+	"animation.h"
+	"collider.h"
+
+1531524130 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\enemy.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1531847484 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\enemy2.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"enemy2.h"
+	"animation.h"
+	"collider.h"
+
+1531847439 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\enemy2.h
+	<SFML/Graphics.hpp>
+	"animation.h"
+	"collider.h"
+
+1564019462 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\main.cpp
+	"scenemenu.h"
+	"sceneloading.h"
+	"scenegame.h"
+	"scenegame2.h"
+	"sceneselection.h"
+	"scenegame3.h"
+	"scenegame4.h"
+	"scenegame5.h"
+	"scenescoreboard.h"
+	"sceneconsole.h"
+	"scenehowtoplay.h"
+	"ywgo.h"
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+
+1532561351 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenemenu.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"menu.h"
+
+1563953710 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\menu.h
+	"SFML/Graphics.hpp"
+
+1563957583 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\sceneloading.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+
+1564005128 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenegame.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"points.h"
+	"data.h"
+
+1563952816 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\textures.h
+	<SFML/Graphics.hpp>
+	<iostream>
+	<cstdlib>
+
+1532380314 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\hud.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+
+1530000636 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\platform.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+
+1531762090 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\stage.h
+	<SFML/Graphics.hpp>
+	"collider.h"
+	"platform.h"
+
+1563841979 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\extras.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"player.h"
+	"abilities.h"
+
+1563952002 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\abilities.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	"player.h"
+	"bullet.h"
+
+1532483136 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\points.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+
+1564013457 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenegame2.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1564009053 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\sceneselection.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"selection.h"
+	"textures.h"
+	"data.h"
+
+1563847147 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\selection.h
+	"SFML/Graphics.hpp"
+	<cstring>
+
+1564013811 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenegame3.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1564013894 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenegame4.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1564014131 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenegame5.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"textures.h"
+	"animation.h"
+	"hud.h"
+	"player.h"
+	"platform.h"
+	"bullet.h"
+	"bullet2.h"
+	"stage.h"
+	"enemy.h"
+	"extras.h"
+	"data.h"
+	"abilities.h"
+
+1564027864 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenescoreboard.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	<cstring>
+	"data.h"
+	"scoreboard.h"
+
+1532569404 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\sceneconsole.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	"console.h"
+
+1563958951 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\ywgo.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	<cstring>
+	"menu.h"
+	"data.h"
+	"scoreboard.h"
+
+1563954045 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\menu.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"menu.h"
+	"data.h"
+	"scoreboard.h"
+
+1530429718 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\platform.cpp
+	<SFML/Graphics.hpp>
+	"platform.h"
+	"collider.h"
+
+1530979203 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\player.cpp
+	<SFML/Graphics.hpp>
+	"player.h"
+	"animation.h"
+	"collider.h"
+
+1563958596 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scoreboard.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"scoreboard.h"
+	"data.h"
+
+1564007183 source:c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\selection.cpp
+	<SFML/Graphics.hpp>
+	<iostream>
+	"selection.h"
+	<cstring>
+
+1564002900 c:\users\cryox\onedrive\escritorio\proyecto final lab 2\project\juego\game\scenehowtoplay.h
+	<SFML/Graphics.hpp>
+	<SFML/Audio.hpp>
+	<iostream>
+	<math.h>
+	<cstdlib>
+	<vector>
+	<cstring>
+	"data.h"
+	"scoreboard.h"
+

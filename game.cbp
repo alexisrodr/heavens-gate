@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="game" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/game" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/game" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="abilities.h" />
+		<Unit filename="animation.cpp" />
+		<Unit filename="animation.h" />
+		<Unit filename="bullet.cpp" />
+		<Unit filename="bullet.h" />
+		<Unit filename="bullet2.cpp" />
+		<Unit filename="bullet2.h" />
+		<Unit filename="collider.cpp" />
+		<Unit filename="collider.h" />
+		<Unit filename="console.cpp" />
+		<Unit filename="console.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="data.h" />
+		<Unit filename="enemy.cpp" />
+		<Unit filename="enemy.h" />
+		<Unit filename="enemy2.cpp" />
+		<Unit filename="enemy2.h" />
+		<Unit filename="extras.h" />
+		<Unit filename="hud.h" />
+		<Unit filename="images/JustMyType.otf" />
+		<Unit filename="images/atkspeed.png" />
+		<Unit filename="images/bomb.png" />
+		<Unit filename="images/devil_knight.png" />
+		<Unit filename="images/door.png" />
+		<Unit filename="images/doubledamage.png" />
+		<Unit filename="images/enemy.png" />
+		<Unit filename="images/enemy2.png" />
+		<Unit filename="images/enemyfire.png" />
+		<Unit filename="images/enemyfire2.png" />
+		<Unit filename="images/enemyfire3.png" />
+		<Unit filename="images/fire.png" />
+		<Unit filename="images/floor.png" />
+		<Unit filename="images/healing.png" />
+		<Unit filename="images/hud-abilities.png" />
+		<Unit filename="images/hud-bars.png" />
+		<Unit filename="images/hud.png" />
+		<Unit filename="images/life.png" />
+		<Unit filename="images/none.png" />
+		<Unit filename="images/scoreboard.png" />
+		<Unit filename="images/shield.png" />
+		<Unit filename="images/sky2.png" />
+		<Unit filename="images/speed.png" />
+		<Unit filename="images/supershot.png" />
+		<Unit filename="images/wallD.png" />
+		<Unit filename="images/wallL.png" />
+		<Unit filename="images/wallR.png" />
+		<Unit filename="images/wallU.png" />
+		<Unit filename="main.cpp" />
+		<Unit filename="menu.cpp" />
+		<Unit filename="menu.h" />
+		<Unit filename="platform.cpp" />
+		<Unit filename="platform.h" />
+		<Unit filename="player.cpp" />
+		<Unit filename="player.h" />
+		<Unit filename="points.h" />
+		<Unit filename="sceneconsole.h" />
+		<Unit filename="scenegame.h" />
+		<Unit filename="scenegame2.h" />
+		<Unit filename="scenegame3.h" />
+		<Unit filename="scenegame4.h" />
+		<Unit filename="scenegame5.h" />
+		<Unit filename="scenehowtoplay.h" />
+		<Unit filename="sceneloading.h" />
+		<Unit filename="scenemenu.h" />
+		<Unit filename="scenescoreboard.h" />
+		<Unit filename="sceneselection.h" />
+		<Unit filename="scoreboard.cpp" />
+		<Unit filename="scoreboard.h" />
+		<Unit filename="selection.cpp" />
+		<Unit filename="selection.h" />
+		<Unit filename="stage.h" />
+		<Unit filename="textures.h" />
+		<Unit filename="ywgo.h" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

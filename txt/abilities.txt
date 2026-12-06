@@ -1,0 +1,7 @@
+0CURACION: cura 30 puntos de vida, 5seg CD
+1ESCUDO: escudo de 40 puntos de vida, 10seg CD
+2DAMAGE X2: daño doble por 3seg, 8seg CD
+3SUPER SHOT: disparo grande de triple daño, 10seg CD
+4BOMB: deja una bomba, 2seg de espera, 8seg CD, 30dmg
+5ATTACK SPEED: rafaga por 1seg, 8seg CD
+6SPEED: v de movimiento doble por 4 seg, 8seg CD
